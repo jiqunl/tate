@@ -33,13 +33,6 @@
     portrait.addEventListener('error',fallback);
     if (portrait.complete && !portrait.naturalWidth) fallback();
   }
-  const options = all('.choices button');
-  options.forEach((button,index) => button.addEventListener('click', () => {
-    options.forEach(b => b.setAttribute('aria-pressed', String(b === button)));
-    one('.response').textContent = index === 0 ?
-      'Both reports establish a need for cooling centers. Neither tells you who can work this weekend. A staffing roster would help answer that question.' :
-      'The missing evidence is staff availability. Compare the weekend shift roster with the number of workers each center requires. Another report on the heat would leave the same gap.';
-  }));
 
   const controls = one('.controls');
   if (!controls) return;

@@ -12,9 +12,9 @@
 html{scroll-padding-top:calc(var(--mast) + 20px);scroll-behavior:smooth}
 body,h1,h2,h3,p{margin:0}
 body{font:1rem/1.6 var(--display);color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}
-button,a,input,summary{font:inherit;color:inherit;touch-action:manipulation}
+button,a,input{font:inherit;color:inherit;touch-action:manipulation}
 button,input{border:0;background:none;padding:0}
-button,a,summary{cursor:pointer}
+button,a{cursor:pointer}
 a{text-decoration:none}
 button,.btn,.line,a{transition:background-color .18s,color .18s,border-color .18s,text-decoration-color .18s}
 h1,h2,h3{font-weight:700;text-wrap:balance;line-height:1.09;letter-spacing:-.047em}
@@ -62,11 +62,11 @@ nav a[aria-current],nav a:hover{color:var(--gold)}
 nav a[aria-current]::after,nav a:hover::after{transform:scaleX(1)}
 .contact{min-height:42px;font-size:.96rem;padding:9px 21px}
 .menu{display:none}
-.hero,.banner,.task{color:white;background:var(--black);overflow:hidden}
+.hero,.banner{color:white;background:var(--black);overflow:hidden}
 .hero .wrap,.banner .wrap{position:relative;isolation:isolate;display:flex;align-items:center}
 .hero .wrap{min-height:clamp(550px,43vw,685px);padding:clamp(57px,5vw,86px) 0}
 .opening{width:57%;position:relative;z-index:1}
-.hero .smallcap,.task .smallcap{color:var(--gold)}
+.hero .smallcap{color:var(--gold)}
 .hero .smallcap{margin-bottom:23px;letter-spacing:.095em}
 .hero h1{font-size:clamp(3rem,5.53vw,5.2rem);line-height:1.01;letter-spacing:-.059em;text-wrap:initial}
 .hero h1 span{color:var(--gold)}
@@ -95,25 +95,13 @@ nav a[aria-current]::after,nav a:hover::after{transform:scaleX(1)}
 .feature p,.area p:not(.smallcap),.discussion p,.paths p,.person p:not(.smallcap),.abstract{color:var(--gray);margin-top:14px;font-size:1.055rem;line-height:1.61}
 .about{background:#f4f4f2}
 .about .double{align-items:start}
-.about h2,.task h2{font-size:clamp(2.3rem,3.75vw,3.9rem)}
-.task .double{align-items:center}
-.task .lead{color:#cfcfcd;margin-top:22px;font-size:clamp(1.05rem,1.35vw,1.26rem)}
-.exercise{padding-left:8%;border-left:1px solid #4a4a49}
-.exercise h3{font:400 clamp(1.32rem,1.86vw,1.92rem)/1.37 var(--reading);letter-spacing:-.025em}
-.choices{display:grid;gap:10px;margin:22px 0 15px}
-.choices button{display:flex;align-items:center;gap:13px;border:1px solid #737373;border-radius:4px;padding:15px 17px;text-align:left}
-.choices button::before{content:"";width:14px;height:14px;flex-shrink:0;border:1px solid #bbb;border-radius:50%}
-.choices button[aria-pressed=true],.choices button:hover{border-color:var(--gold)}
-.choices button[aria-pressed=true]::before{background:var(--gold);border-color:var(--gold);box-shadow:inset 0 0 0 3px #101010}
-.response:not(:empty){border-left:3px solid var(--gold);padding:0 16px;margin-block:20px}
-summary{font-weight:700;color:var(--gold);width:fit-content;padding:6px 0}
-small{display:block;font-size:.9rem;color:#bbb;margin-top:9px}
+.about h2{font-size:clamp(2.3rem,3.75vw,3.9rem)}
 .endcap{background:var(--gold);padding:60px 0}
 .endcap h2{font-size:clamp(1.75rem,2.8vw,2.8rem)}
 .endcap .smallcap::before{display:none}
 .endcap .smallcap{margin-bottom:12px}
 .endcap .btn{flex-shrink:0}
-.areas{padding-block:20px}
+.areas{padding-top:20px;border-bottom:1px solid var(--rule)}
 .area{display:grid;grid-template-columns:30% 1fr;gap:7%;align-items:center;padding-block:clamp(42px,4.5vw,72px)}
 .area+.area{border-top:1px solid var(--rule)}
 .area .cover{aspect-ratio:1.35}
@@ -220,7 +208,6 @@ footer a:not(.brand):hover{text-decoration:underline;color:white;text-underline-
  header.open nav{display:block}
  .hero .smallcap{font-size:.75rem;letter-spacing:.015em}
  .double{grid-template-columns:1fr;gap:28px}
- .exercise{padding:0;border:none}
  .paths,.discussion{grid-template-columns:1fr;gap:32px}
  .discussion{margin-top:30px}
  .hero .wrap{min-height:450px}
@@ -266,7 +253,7 @@ footer a:not(.brand):hover{text-decoration:underline;color:white;text-underline-
  .paper h2{font-size:1.28rem}
  .paper .abstract{font-size:1rem}
  .paper .actions{gap:13px 21px}
- .about h2,.task h2{font-size:2rem}
+ .about h2{font-size:2rem}
  .lead{font-size:1.08rem}
  .endcap{padding-block:40px}
  .endcap .wrap{align-items:start;flex-direction:column}
