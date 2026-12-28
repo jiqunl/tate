@@ -5,20 +5,23 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Center of TATE at UWM | Trustworthy AI Technologies and Experiences</title>
   <meta name="description" content="The Center of TATE at the University of Wisconsin–Milwaukee studies how AI changes the way people find evidence, make decisions, and learn.">
+  <meta property="og:title" content="Center of TATE at UWM | Trustworthy AI Technologies and Experiences">
+  <meta property="og:description" content="The Center of TATE at the University of Wisconsin–Milwaukee studies how AI changes the way people find evidence, make decisions, and learn.">
+  <meta property="og:type" content="website">
   <meta name="theme-color" content="#101010">
   <meta name="robots" content="noindex,nofollow">
   <link rel="icon" href="tate.svg" type="image/svg+xml">
   <link rel="preload" href="DMSans-700Bold.woff" as="font" type="font/woff" crossorigin>
-  <link rel="stylesheet" href="site.css">
-  <script src="site.js" defer></script>
+  <link rel="stylesheet" href="site.css?v=10">
+  <script src="site.js?v=10" defer></script>
 </head>
 <body class="index">
 <a class="skip" href="#main">Skip to content</a>
 <header>
   <div class="wrap head">
     <a class="brand" href="index.html" aria-label="Center of TATE home"><img src="tate.svg" alt="" width="38" height="38"><span><span style="display:block;font-size:.33em;line-height:1.25;letter-spacing:.09em;text-transform:uppercase;color:var(--gold);white-space:nowrap">Center of</span> TATE</span></a>
-    <nav id="navigation" aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="research.html">Research</a><a href="publications.html">Publications</a><a href="people.html">People</a><a href="talks.html">Talks</a><a href="openings.html">Openings</a></nav>
-    <a class="btn gold contact" href="get-involved.html">Get involved</a>
+    <nav id="navigation" aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="research.html">Research</a><a href="publications.html">Publications</a><a href="people.html">People</a><a href="talks.html">Talk Series</a><a href="openings.html">Openings</a></nav>
+    <a class="btn gold contact" href="get-involved.html">Collaborate</a>
     <button class="menu" aria-expanded="false" aria-label="Open menu" aria-controls="navigation"><span></span><span></span></button>
   </div>
 </header>
@@ -27,46 +30,54 @@
   <div class="opening">
     <p class="smallcap">University of Wisconsin–Milwaukee</p>
     <h1><span>Trustworthy AI</span><br>Technologies and<br>Experiences</h1>
-    <p class="summary">At the Center of TATE, we study how AI shapes human judgment and how people can stay in control of what they learn, trust, and decide.</p>
+    <p class="summary">At the Center of TATE, we study how AI shapes human judgment, how to evaluate AI systems, and what people learn from using them.</p>
     <div class="actions"><a class="btn gold" href="research.html">Explore research</a><a class="btn ghost" href="publications.html">Browse publications</a></div>
   </div>
   <img class="hero-art" fetchpriority="high" src="judgment.webp" alt="" width="1536" height="1024">
 </div></section>
-<section class="wrap highlights pad"><div class="spread"><h2>Research highlights</h2><a class="line" href="publications.html">All publications</a></div>
+<section class="news" aria-labelledby="news"><div class="wrap">
+  <h2 id="news" class="smallcap">Latest News</h2><p>Coming soon</p>
+</div></section>
+<section class="wrap highlights pad" aria-labelledby="projects">
+  <div class="spread"><h2 id="projects">Flagship projects</h2><a class="line" href="research.html#themes">Research themes</a></div>
   <div class="three"><article class="feature">
-      <a href="publications.html#framing">
-        <div class="cover"><img src="choice.webp" alt="" width="1536" height="1024"></div>
-        <div class="venue">NeurIPS <span>2026</span></div>
-        <h3>When wording changes a model’s judgment</h3>
+      <a href="human-judgment.html">
+        <div class="cover"><img src="bias.webp" alt="" width="1536" height="1024" loading="lazy"></div>
+        <h3>Human Judgment in the Age of Agentic AI</h3>
       </a>
-      <p>Can a claim sound more convincing simply because an expert appears to endorse it? FrameRef helps researchers test when fine-tuning changes a model’s response to this kind of framing.</p>
+      <p>How do the options an AI agent puts first shape the alternatives people consider later?</p>
     </article><article class="feature">
-      <a href="publications.html#seeing">
-        <div class="cover"><img src="source.webp" alt="" width="1536" height="1024"></div>
-        <div class="venue">CHI <span>Accepted</span></div>
-        <h3>Seeing to Think?</h3>
+      <a href="ai-evaluation.html">
+        <div class="cover"><img src="choice.webp" alt="" width="1536" height="1024" loading="lazy"></div>
+        <h3>Trustworthy AI Evaluation</h3>
       </a>
-      <p>Where should citations appear in an AI answer? A study with 372 participants compared four interfaces and traced how people inspected sources and used evidence in their writing.</p>
+      <p>We test whether AI judges give the same evidence a different score when its wording or position changes.</p>
     </article><article class="feature">
-      <a href="publications.html#bounded">
-        <div class="cover"><img src="bias.webp" alt="" width="1536" height="1024"></div>
-        <div class="venue">Communications of the ACM <span>2026</span></div>
-        <h3>Bounded Minds, Generative Machines</h3>
+      <a href="learning-resilience.html">
+        <div class="cover"><img src="making.webp" alt="" width="1536" height="1024" loading="lazy"></div>
+        <h3>Learning and Digital Resilience</h3>
       </a>
-      <p>People rely on mental shortcuts when time and attention are scarce. This article asks how conversational AI can help readers question a first impression before acting on it.</p>
+      <p>We study which forms of AI assistance help people evaluate evidence and solve new problems on their own.</p>
     </article></div>
 </section>
+<section class="wrap selections pad" aria-labelledby="selected-work">
+  <div class="spread"><h2 id="selected-work">Selected publications</h2><a class="line" href="publications.html">All publications</a></div>
+  <div class="three"><article><div class="venue">NeurIPS <span>2026</span></div>
+        <h3><a href="publications.html#framing">When wording changes a model’s judgment</a></h3></article><article><div class="venue">CHI <span>Accepted</span></div>
+        <h3><a href="publications.html#seeing">Seeing to Think?</a></h3></article><article><div class="venue">Communications of the ACM <span>2026</span></div>
+        <h3><a href="publications.html#bounded">Bounded Minds, Generative Machines</a></h3></article></div>
+</section>
 <section class="about pad"><div class="wrap double">
-  <div><p class="smallcap">About the center</p><h2>What stays with you when AI steps away?</h2></div>
-  <div class="lead"><p>An assistant can make a difficult task easier today. We ask whether that experience also helps someone spot a misleading claim, explain a decision, or solve a new problem tomorrow.</p>
-  <p>Jiqun Liu founded the Center of TATE in UWM’s <a href="https://uwm.edu/community-engagement-professions/">College of Community Engagement &amp; Professions</a>. We bring researchers, students, and community partners together to study how people use AI in everyday settings.</p><a href="people.html" class="line">Meet the team</a></div>
+  <div><p class="smallcap">About the center</p><h2>Interdisciplinary AI research at UWM</h2></div>
+  <div class="lead"><p>Jiqun Liu founded the Center of TATE in UWM’s <a href="https://uwm.edu/community-engagement-professions/">College of Community Engagement &amp; Professions</a>. Faculty, students, and community partners bring questions about AI from classrooms, workplaces, and public services.</p>
+  <p>The center brings these groups together through research projects and the <a href="talks.html">TATE Talk Series</a>. The HCIR Lab develops tools for studying how people search for information and use recommendations.</p><a href="people.html" class="line">Meet the team</a></div>
 </div></section>
-<section class="endcap"><div class="wrap"><h2>Have a question about AI in your work?</h2><a href="get-involved.html" class="btn black">Get involved</a></div></section></main>
+<section class="endcap"><div class="wrap"><h2>Research partnerships</h2><a href="get-involved.html" class="btn black">Collaborate</a></div></section></main>
 <footer><div class="wrap">
   <div class="bottom">
     <div><a class="brand" href="index.html" aria-label="Center of TATE home"><img src="tate.svg" alt="" width="38" height="38"><span><span style="display:block;font-size:.33em;line-height:1.25;letter-spacing:.09em;text-transform:uppercase;color:var(--gold);white-space:nowrap">Center of</span> TATE</span></a><p>Trustworthy AI Technologies and Experiences<br>University of Wisconsin–Milwaukee</p></div>
-    <div><h2>Explore</h2><a href="research.html">Research</a><a href="publications.html">Publications</a><a href="people.html">People</a><a href="talks.html">Talks</a><a href="openings.html">Openings</a></div>
-    <div><h2>Connect</h2><a href="get-involved.html">Get involved</a><a href="https://uwm.edu/community-engagement-professions/">College of Community Engagement &amp; Professions</a><a href="https://uwm.edu/informationstudies/">School of Information Studies</a><a href="https://ouhcirgroup.github.io/">HCIR Lab</a></div>
+    <div><h2>Explore</h2><a href="research.html">Research</a><a href="publications.html">Publications</a><a href="people.html">People</a><a href="talks.html">Talk Series</a><a href="openings.html">Openings</a></div>
+    <div><h2>Connect</h2><a href="get-involved.html">Collaborate</a><a href="https://uwm.edu/community-engagement-professions/">College of Community Engagement &amp; Professions</a><a href="https://uwm.edu/informationstudies/">School of Information Studies</a><a href="https://ouhcirgroup.github.io/">HCIR Lab</a></div>
   </div>
   <div class="base" style="row-gap:24px">
     <div><h2>Location</h2>Milwaukee, Wisconsin<br>United States</div>

@@ -5,20 +5,23 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Publications | Center of TATE at UWM</title>
   <meta name="description" content="Browse research on human judgment, search, learning with AI, and evaluation of language models.">
+  <meta property="og:title" content="Publications | Center of TATE at UWM">
+  <meta property="og:description" content="Browse research on human judgment, search, learning with AI, and evaluation of language models.">
+  <meta property="og:type" content="website">
   <meta name="theme-color" content="#101010">
   <meta name="robots" content="noindex,nofollow">
   <link rel="icon" href="tate.svg" type="image/svg+xml">
   <link rel="preload" href="DMSans-700Bold.woff" as="font" type="font/woff" crossorigin>
-  <link rel="stylesheet" href="site.css">
-  <script src="site.js" defer></script>
+  <link rel="stylesheet" href="site.css?v=10">
+  <script src="site.js?v=10" defer></script>
 </head>
 <body class="publications">
 <a class="skip" href="#main">Skip to content</a>
 <header>
   <div class="wrap head">
     <a class="brand" href="index.html" aria-label="Center of TATE home"><img src="tate.svg" alt="" width="38" height="38"><span><span style="display:block;font-size:.33em;line-height:1.25;letter-spacing:.09em;text-transform:uppercase;color:var(--gold);white-space:nowrap">Center of</span> TATE</span></a>
-    <nav id="navigation" aria-label="Main"><a href="index.html">Home</a><a href="research.html">Research</a><a href="publications.html" aria-current="page">Publications</a><a href="people.html">People</a><a href="talks.html">Talks</a><a href="openings.html">Openings</a></nav>
-    <a class="btn gold contact" href="get-involved.html">Get involved</a>
+    <nav id="navigation" aria-label="Main"><a href="index.html">Home</a><a href="research.html">Research</a><a href="publications.html" aria-current="page">Publications</a><a href="people.html">People</a><a href="talks.html">Talk Series</a><a href="openings.html">Openings</a></nav>
+    <a class="btn gold contact" href="get-involved.html">Collaborate</a>
     <button class="menu" aria-expanded="false" aria-label="Open menu" aria-controls="navigation"><span></span><span></span></button>
   </div>
 </header>
@@ -34,72 +37,77 @@
           <button data-filter="models" aria-pressed="false">AI evaluation</button>
           <button data-filter="learning" aria-pressed="false">Learning</button>
         </div>
-        <label class="searchbox"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6.75"/><path d="m15 15 6 6"/></svg>
+        <div class="find-work">
+          <label class="year"><select aria-label="Publication year or status">
+            <option value="all">All years</option><option value="2026">2026</option><option value="2025">2025</option><option value="2024">2024</option><option value="accepted">Accepted</option>
+          </select></label>
+          <label class="searchbox"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6.75"/><path d="m15 15 6 6"/></svg>
           <input type="search" aria-label="Search papers by author, topic, or venue" placeholder="Search publications"></label>
+        </div>
        </div>
        <div class="results" role="status"></div>
        <div class="empty" hidden><h2>No papers match this search.</h2><button type="button" class="line">Clear filters</button></div>
-       <article class="paper" id="framing" data-topics="models judgment" data-abbr="">
+       <article class="paper" id="framing" data-topics="models judgment" data-year="2026" data-abbr="">
     <div class="publication-meta"><span>NeurIPS</span><span>2026</span></div>
     <div><h2><a href="https://arxiv.org/abs/2602.15273">Stability Regimes for Framing-Sensitive Fine-Tuning in Language Models</a></h2><p class="authors">Victor De Lima, Jiqun Liu, and Grace Hui Yang</p>
       <p class="abstract">Can a claim sound more convincing simply because an expert appears to endorse it? FrameRef helps researchers test when fine-tuning changes a model’s response to this kind of framing.</p>
       <div class="actions"><a class="line" href="https://arxiv.org/abs/2602.15273">Read paper</a><a class="line" href="https://github.com/infosenselab/framing-sensitive-ft">Dataset and code</a></div>
-    </div></article><article class="paper" id="seeing" data-topics="search learning judgment" data-abbr="">
+    </div></article><article class="paper" id="seeing" data-topics="search learning judgment" data-year="accepted" data-abbr="">
     <div class="publication-meta"><span>CHI</span><span>Accepted</span></div>
     <div><h2><a href="https://arxiv.org/abs/2601.14611">Seeing to Think? How Source Transparency Design Shapes Interactive Information Seeking and Evaluation in Conversational AI</a></h2><p class="authors">Jiangen He and Jiqun Liu</p>
       <p class="abstract">Where should citations appear in an AI answer? A study with 372 participants compared four interfaces and traced how people inspected sources and used evidence in their writing.</p>
       <div class="actions"><a class="line" href="https://arxiv.org/abs/2601.14611">Read preprint</a></div>
-    </div></article><article class="paper" id="bounded" data-topics="judgment" data-abbr="CACM">
+    </div></article><article class="paper" id="bounded" data-topics="judgment" data-year="2026" data-abbr="CACM">
     <div class="publication-meta"><span>Communications of the ACM</span><span>2026</span></div>
     <div><h2><a href="https://doi.org/10.1145/3790104">Bounded Minds, Generative Machines</a></h2><p class="authors">Jiqun Liu</p>
       <p class="abstract">People rely on mental shortcuts when time and attention are scarce. This article asks how conversational AI can help readers question a first impression before acting on it.</p>
       <div class="actions"><a class="line" href="https://doi.org/10.1145/3790104">Read article</a></div>
-    </div></article><article class="paper" id="threshold" data-topics="models search" data-abbr="">
+    </div></article><article class="paper" id="threshold" data-topics="models search" data-year="2026" data-abbr="">
     <div class="publication-meta"><span>WSDM</span><span>2026</span></div>
     <div><h2><a href="https://doi.org/10.1145/3773966.3779384">Mitigating the Threshold Priming Effect in Large Language Model-Based Relevance Judgments via Personality Simulation</a></h2><p class="authors">Nuo Chen, Hanpei Fang, Jiqun Liu, Wilson Wei, Tetsuya Sakai, and Xiao-Ming Wu</p>
       <p class="abstract">Can a score suggested in advance shift how relevant a model thinks a document is? The authors test whether asking the model to simulate different personalities reduces this effect.</p>
       <div class="actions"><a class="line" href="https://doi.org/10.1145/3773966.3779384">Read paper</a></div>
-    </div></article><article class="paper" id="transparency" data-topics="search judgment" data-abbr="">
+    </div></article><article class="paper" id="transparency" data-topics="search judgment" data-year="2026" data-abbr="">
     <div class="publication-meta"><span>CHIIR</span><span>2026</span></div>
     <div><h2><a href="https://doi.org/10.1145/3786304.3787874">Not All Transparency Is Equal: Source Presentation Effects on Attention, Interaction, and Persuasion in Conversational Search</a></h2><p class="authors">Jiangen He and Jiqun Liu</p>
       <p class="abstract">A conversational search system can show the same sources in several ways. This study examines how those choices affect which sources people notice, open, and find persuasive.</p>
       <div class="actions"><a class="line" href="https://doi.org/10.1145/3786304.3787874">Read paper</a></div>
-    </div></article><article class="paper" id="usefulness" data-topics="models search" data-abbr="">
+    </div></article><article class="paper" id="usefulness" data-topics="models search" data-year="2026" data-abbr="">
     <div class="publication-meta"><span>ICTIR</span><span>2026</span></div>
     <div><h2><a href="https://doi.org/10.1145/3805713.3820429">LLM-Driven Usefulness Judgment for Web Search Evaluation</a></h2><p class="authors">Mouly Dewan, Jiqun Liu, Aditya Gautam, and Chirag Shah</p>
       <p class="abstract">How well can a language model tell which search results actually helped someone complete a task? This paper examines how to evaluate usefulness at scale.</p>
       <div class="actions"><a class="line" href="https://doi.org/10.1145/3805713.3820429">Read paper</a></div>
-    </div></article><article class="paper" id="medical" data-topics="judgment models" data-abbr="TiiS">
+    </div></article><article class="paper" id="medical" data-topics="judgment models" data-year="2026" data-abbr="TiiS">
     <div class="publication-meta"><span>ACM Transactions on Interactive Intelligent Systems</span><span>2026</span></div>
     <div><h2><a href="https://doi.org/10.1145/3820166">The Decoy Dilemma in Online Medical Information Evaluation: A Comparative Study of Credibility Assessments by LLM and Human Judges</a></h2><p class="authors">Jiqun Liu and Jiangen He</p>
       <p class="abstract">Adding an inferior option can change how other options look. This study examines how that effect shapes credibility judgments by people and language models evaluating health information.</p>
       <div class="actions"><a class="line" href="https://doi.org/10.1145/3820166">Read paper</a></div>
-    </div></article><article class="paper" id="functional-fixedness" data-topics="search judgment" data-abbr="">
+    </div></article><article class="paper" id="functional-fixedness" data-topics="search judgment" data-year="2025" data-abbr="">
     <div class="publication-meta"><span>arXiv preprint</span><span>2025</span></div>
     <div><h2><a href="https://arxiv.org/abs/2504.02074">Trapped by Expectations: Functional Fixedness in LLM-Enabled Chat Search</a></h2><p class="authors">Jiqun Liu, Jamshed Karimnazarov, and Ryen W. White</p>
       <p class="abstract">Do familiar search habits carry over to ChatGPT? In a study of 450 participants, experienced web searchers tended to stick with structured queries. When answers fell short of expectations, participants wrote more detailed prompts.</p>
       <div class="actions"><a class="line" href="https://arxiv.org/abs/2504.02074">Read preprint</a></div>
-    </div></article><article class="paper" id="medical-misinformation" data-topics="judgment search" data-abbr="">
+    </div></article><article class="paper" id="medical-misinformation" data-topics="judgment search" data-year="2025" data-abbr="">
     <div class="publication-meta"><span>CHIIR</span><span>2025</span></div>
     <div><h2><a href="https://dl.acm.org/doi/full/10.1145/3698204.3716453">Boundedly Rational Searchers Interacting with Medical Misinformation: Characterizing Context-Dependent Decoy Effects on Credibility and Usefulness Evaluation in Sessions</a></h2><p class="authors">Jiqun Liu and Jiangen He</p>
       <p class="abstract">Can a weaker search result make a misleading claim seem more credible? In a study of 540 people evaluating COVID-19 treatment information, the effect varied with what people already knew and where the decoy appeared in the results.</p>
       <div class="actions"><a class="line" href="https://dl.acm.org/doi/full/10.1145/3698204.3716453">Read paper</a></div>
-    </div></article><article class="paper" id="decoy" data-topics="judgment search" data-abbr="TOIS">
+    </div></article><article class="paper" id="decoy" data-topics="judgment search" data-year="2025" data-abbr="TOIS">
     <div class="publication-meta"><span>ACM Transactions on Information Systems</span><span>2025</span></div>
     <div><h2><a href="https://doi.org/10.1145/3708884">Decoy Effect in Search Interaction: Understanding User Behavior and Measuring System Vulnerability</a></h2><p class="authors">Nuo Chen, Jiqun Liu, Hanpei Fang, Yuankai Luo, Tetsuya Sakai, and Xiao-Ming Wu</p>
       <p class="abstract">How much does the appeal of a search result depend on the weaker options around it? The authors study search behavior and measure how susceptible retrieval systems are to this effect.</p>
       <div class="actions"><a class="line" href="https://doi.org/10.1145/3708884">Read paper</a></div>
-    </div></article><article class="paper" id="threshold-priming" data-topics="models search" data-abbr="">
+    </div></article><article class="paper" id="threshold-priming" data-topics="models search" data-year="2024" data-abbr="">
     <div class="publication-meta"><span>SIGIR-AP</span><span>2024</span></div>
     <div><h2><a href="https://dl.acm.org/doi/abs/10.1145/3673791.3698420">AI Can Be Cognitively Biased: An Exploratory Study on Threshold Priming in LLM-Based Batch Relevance Assessment</a></h2><p class="authors">Nuo Chen, Jiqun Liu, Xiaoyu Dong, Qijiong Liu, Tetsuya Sakai, and Xiao-Ming Wu</p>
       <p class="abstract">Does the order of passages affect how a language model scores them? Models tended to give the same passage a lower score after highly relevant examples and a higher score after less relevant ones.</p>
       <div class="actions"><a class="line" href="https://dl.acm.org/doi/abs/10.1145/3673791.3698420">Read paper</a></div>
-    </div></article></section><section class="endcap"><div class="wrap"><h2>Interested in a research question?</h2><a href="research.html" class="btn black">Explore our research</a></div></section></main>
+    </div></article></section><section class="endcap"><div class="wrap"><h2>Flagship projects</h2><a href="research.html#projects" class="btn black">Explore research</a></div></section></main>
 <footer><div class="wrap">
   <div class="bottom">
     <div><a class="brand" href="index.html" aria-label="Center of TATE home"><img src="tate.svg" alt="" width="38" height="38"><span><span style="display:block;font-size:.33em;line-height:1.25;letter-spacing:.09em;text-transform:uppercase;color:var(--gold);white-space:nowrap">Center of</span> TATE</span></a><p>Trustworthy AI Technologies and Experiences<br>University of Wisconsin–Milwaukee</p></div>
-    <div><h2>Explore</h2><a href="research.html">Research</a><a href="publications.html">Publications</a><a href="people.html">People</a><a href="talks.html">Talks</a><a href="openings.html">Openings</a></div>
-    <div><h2>Connect</h2><a href="get-involved.html">Get involved</a><a href="https://uwm.edu/community-engagement-professions/">College of Community Engagement &amp; Professions</a><a href="https://uwm.edu/informationstudies/">School of Information Studies</a><a href="https://ouhcirgroup.github.io/">HCIR Lab</a></div>
+    <div><h2>Explore</h2><a href="research.html">Research</a><a href="publications.html">Publications</a><a href="people.html">People</a><a href="talks.html">Talk Series</a><a href="openings.html">Openings</a></div>
+    <div><h2>Connect</h2><a href="get-involved.html">Collaborate</a><a href="https://uwm.edu/community-engagement-professions/">College of Community Engagement &amp; Professions</a><a href="https://uwm.edu/informationstudies/">School of Information Studies</a><a href="https://ouhcirgroup.github.io/">HCIR Lab</a></div>
   </div>
   <div class="base"><span>Milwaukee, Wisconsin</span><a href="mailto:jiqunliu@uwm.edu">jiqunliu@uwm.edu</a></div>
 </div></footer>
